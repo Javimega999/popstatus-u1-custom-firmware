@@ -28,6 +28,18 @@ Sustituye al software de fábrica y añade una página web propia para configura
 
 Lee la impresora por **Moonraker** (puerto 7125), **solo lectura**. Nunca le manda órdenes.
 
+## 📸 La página web
+
+Todo se configura desde el navegador, sin apps ni nube.
+
+![Página principal: estado actual, ajustes generales, modo noche y los colores de cada estado](docs/img/web-general.png)
+
+Cada estado tiene su **efecto, color, brillo y velocidad**, y un botón para **probarlo en la barra real**:
+
+![Editor de un estado con los efectos, la paleta de color y los controles de brillo y velocidad](docs/img/web-estado.png)
+
+![La barra encendida mostrando el estado «Imprimiendo»](docs/img/web-barra.png)
+
 ## 🧰 Qué necesitas
 
 - Un BIQU PopStatus para Snapmaker U1 (ESP32-C3).
@@ -119,6 +131,16 @@ It replaces the stock firmware and adds its own web page to set everything up. T
 - OTA updates.
 
 It reads the printer through Moonraker (port 7125) and is **read-only**: it never sends commands.
+
+**The web UI** (in Spanish) — everything is set from the browser, no apps or cloud:
+
+![Main page: current state, general settings, night mode and every state's colours](docs/img/web-general.png)
+
+Each state has its own effect, colour, brightness and speed, with a button to test it on the real bar:
+
+![State editor with effects, colour palette and brightness/speed controls](docs/img/web-estado.png)
+
+![The bar lit up showing the "Printing" state](docs/img/web-barra.png)
 
 **Install**
 1. Back up the stock firmware:
