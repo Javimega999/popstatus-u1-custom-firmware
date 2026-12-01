@@ -25,6 +25,7 @@ Sustituye al software de fábrica y añade una página web propia para configura
   - Botón para **probar cada estado en la barra real**.
 - 🌙 **Modo noche** con horario y **apagado automático** en reposo.
 - 📶 **WiFi configurable desde la web.** Si pierde la conexión, crea la red **«PopStatus rescate»** para configurarla otra vez.
+- 🔐 **La web va con contraseña.** La primera vez que entras, el navegador te pide el usuario y la contraseña que pusiste.
 - ⬆️ **Actualizaciones por WiFi (OTA):** no hace falta abrirlo.
 
 Lee la impresora por **Moonraker** (puerto 7125), **solo lectura**. Nunca le manda órdenes.
@@ -129,6 +130,7 @@ It replaces the stock firmware and adds its own web page to set everything up. T
 - Live web UI with layers, time left and temperatures, plus "test this state on the bar".
 - Night mode and auto-off when idle.
 - Wi-Fi change from the web, plus a rescue hotspot.
+- Password-protected web page: the browser asks for it the first time you open it.
 - OTA updates.
 
 It reads the printer through Moonraker (port 7125) and is **read-only**: it never sends commands.

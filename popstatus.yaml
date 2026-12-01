@@ -59,6 +59,11 @@ http_request:
 web_server:
   port: 80
   version: 3
+  # Contrasena de la web: el navegador la pide la primera vez que entras.
+  # Pon tus datos en secrets.yaml (web_username y web_password).
+  auth:
+    username: !secret web_username
+    password: !secret web_password
   js_url: ""
   js_include: "ui.js"
   sorting_groups:
