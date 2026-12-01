@@ -14,6 +14,7 @@ Sustituye al software de fábrica y añade una página web propia para configura
   Sin impresora · Reposo · Preparando · Calentando · Imprimiendo · Pausa · Terminado · Error · Cama caliente · Enfriando · Listo para despegar
 - 🔌 **Se apaga sola si la impresora está apagada**, en vez de quedarse con la luz azul.
 - 🎨 **Color del filamento en uso** en la barra de progreso.
+  Si el filamento es **negro o muy oscuro** (casi no se vería en los LEDs), usa el color que tengas puesto para ese estado.
 - 🛏️ **Detecta la placa por la temperatura de la cama**:
   - **PEI:** verde fijo al terminar.
   - **CryoGrip:** barra azul que se vacía mientras se enfría y verde cuando ya puedes despegar la pieza.
@@ -120,7 +121,7 @@ It replaces the stock firmware and adds its own web page to set everything up. T
 **Features**
 - 11 printer states, each with its own effect, colour, brightness and speed.
 - Turns off when the printer is off.
-- Active filament colour on the progress bar.
+- Active filament colour on the progress bar. If the filament is black or very dark (barely visible on the LEDs), it falls back to that state's configured colour.
 - PEI / CryoGrip plate detection by bed temperature:
   - PEI: solid green when the print finishes.
   - CryoGrip: blue "cooling" bar, then green when the part is ready to remove.
